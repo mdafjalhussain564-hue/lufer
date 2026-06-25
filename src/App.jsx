@@ -9,6 +9,9 @@ import Connacts from './components/Connacts'
 import "aos/dist/aos.css";
 import AOS from "aos";
 import { useEffect } from "react";
+import Footer from './components/Footer';
+import F1jacket from './components/F1jacket';
+import Contact from './components/Contact';
 
 const App = () => {
 
@@ -28,7 +31,11 @@ const App = () => {
           <Route path='/pages' element={<Pages />} />
           <Route path='/blog' element={<Blog />} />
           <Route path='/Connacts' element={<Connacts />} />
+          <Route path='F1jacket' element={<F1jacket />} />
+          <Route path='Contact' element={<Contact />} />
+
         </Routes>
+        <Footer />
       </BrowserRouter>
     </div>
   )
